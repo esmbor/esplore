@@ -34,10 +34,10 @@ const categoryColors: Record<string, string> = {
 };
 
 const INITIAL_CENTER: [number, number] = [
-  58, 8,
+  50, -30,
 ];
 
-const INITIAL_ZOOM = 3.7;
+const INITIAL_ZOOM = 2.75;
 
 export default function MapClient({
   places,
